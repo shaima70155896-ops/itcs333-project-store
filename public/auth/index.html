@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account | Campus Marketplace</title>
+  <link rel="stylesheet" href="/auth/auth.css">
+  <script src="/app.js" defer></script>
+  <script src="/auth/auth.js" defer></script>
+</head>
+<body>
+  <header><a href="/">Campus Marketplace</a></header>
+  <main>
+    <h1>Account</h1>
+    <p id="error-banner" class="message error" role="alert"></p>
+    <p id="account-message" class="message" role="status"></p>
+    <div id="guest-forms" class="forms" hidden>
+      <form id="login-form">
+        <h2>Sign in</h2>
+        <label for="login-username">Username</label>
+        <input id="login-username" name="username" autocomplete="username" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Sign in</button>
+      </form>
+      <form id="register-form">
+        <h2>Create account</h2>
+        <label for="register-username">Username</label>
+        <input id="register-username" name="username" autocomplete="username" maxlength="50" required>
+        <label for="register-password">Password</label>
+        <input id="register-password" name="password" type="password" autocomplete="new-password" required>
+        <button type="submit">Create account</button>
+      </form>
+    </div>
+    <section id="profile" aria-labelledby="profile-heading" hidden>
+      <h2 id="profile-heading">Signed in</h2>
+      <p id="profile-user"></p>
+      <button id="logout" type="button">Sign out</button>
+    </section>
+  </main>
+</body>
+</html>
